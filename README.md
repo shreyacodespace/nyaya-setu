@@ -6,6 +6,8 @@
 
 NyayaSetu AI aims to bridge the gap between ordinary citizens and complex legal information through AI-assisted document analysis, simplified explanations, rights awareness and guided access to public legal resources.
 
+PROTOTYPE LINK - https://nyaya-setu-e97n.onrender.com/
+
 > **Our belief:** Understanding your rights should not require a law degree.
 
 ---
